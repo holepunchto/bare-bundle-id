@@ -22,7 +22,7 @@ const bundle = new Bundle()
   .write('/bar.js', 'module.exports = 42')
 
 bundle.id = id(bundle).toString('hex')
-// 33824862...
+// 15e1fb84...
 ```
 
 ## API
