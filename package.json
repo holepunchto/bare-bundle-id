@@ -9,6 +9,12 @@
     },
     "./package": "./package.json"
   },
+  "imports": {
+    "crypto": {
+      "bare": "bare-crypto",
+      "default": "crypto"
+    }
+  },
   "files": [
     "index.js",
     "index.d.ts"
@@ -31,7 +37,7 @@
   },
   "homepage": "https://github.com/holepunchto/bare-bundle-id#readme",
   "dependencies": {
-    "sodium-native": "^5.0.9"
+    "bare-crypto": "^1.16.1"
   },
   "peerDependencies": {
     "bare-buffer": "*",

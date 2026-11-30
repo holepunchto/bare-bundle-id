@@ -12,5 +12,5 @@ test('basic', (t) => {
 
   bundle.id = id(bundle).toString('hex')
 
-  t.comment(bundle.id)
+  t.is(bundle.id, '15e1fb84e9ff82db5aba42c6fd09a56bd1160aa613273d42283cb56aa9f86fb6')
 })
